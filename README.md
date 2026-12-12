@@ -214,7 +214,3 @@ Contributions that improve examples, add documentation, or fix issues are welcom
 **Abhay Pandit**
 
 GitHub: [@abhaypandit-techhub](https://github.com/abhaypandit-techhub)
-
-## License
-
-No license has been declared for this repository. Use and distribution of the project may require permission from the repository owner.
